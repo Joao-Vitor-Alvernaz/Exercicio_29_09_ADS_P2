@@ -1,0 +1,8 @@
+C:\Users\Vitor\Desktop\Programacao_Visual\Exercicio_29_09\bin\Debug\Exercicio_29_09.exe.config
+C:\Users\Vitor\Desktop\Programacao_Visual\Exercicio_29_09\bin\Debug\Exercicio_29_09.exe
+C:\Users\Vitor\Desktop\Programacao_Visual\Exercicio_29_09\bin\Debug\Exercicio_29_09.pdb
+C:\Users\Vitor\Desktop\Programacao_Visual\Exercicio_29_09\obj\Debug\Exercicio_29_09.csproj.AssemblyReference.cache
+C:\Users\Vitor\Desktop\Programacao_Visual\Exercicio_29_09\obj\Debug\Exercicio_29_09.csproj.CoreCompileInputs.cache
+C:\Users\Vitor\Desktop\Programacao_Visual\Exercicio_29_09\obj\Debug\Exercicio_29_09.exe
+C:\Users\Vitor\Desktop\Programacao_Visual\Exercicio_29_09\obj\Debug\Exercicio_29_09.pdb
+C:\Users\Vitor\Desktop\Programacao_Visual\Exercicio_29_09\obj\Debug\Exercicio_29_09.exe.config
